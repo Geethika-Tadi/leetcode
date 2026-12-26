@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 33 / 238 (13.9%)
+- **Completed:** 34 / 238 (14.3%)
 
 ---
 
@@ -96,7 +96,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Count Nice Pairs
 
 ### 📂 MODULE  3.5: SORTINGBASED THINKING Sort
-- [ ] Sort Colors
+- [x] [Sort Colors](./Java/Medium/75. Sort Colors/)
 - [x] [Sort Array by Parity](./Python/Easy/941. Sort Array By Parity/)
 - [ ] Squares of a Sorted Array
 - [x] [Third Maximum Number](./Python/Easy/414. Third Maximum Number/)
