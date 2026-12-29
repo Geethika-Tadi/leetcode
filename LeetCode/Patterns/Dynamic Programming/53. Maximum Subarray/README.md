@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/maximum-subarray/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Divide and Conquer, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 76.7 MB
+- **Runtime:** 19 ms
+- **Memory:** 31 MB
 
 ---
 
