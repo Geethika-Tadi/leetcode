@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 35 / 238 (14.7%)
+- **Completed:** 37 / 238 (15.5%)
 
 ---
 
@@ -193,7 +193,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] First Palindromic String
 - [ ] Reverse Only Letters
 - [x] [Reverse Vowels of a String](./Python/Easy/345. Reverse Vowels of a String/)
-- [ ] Longest Substring Without Repeating Characters
+- [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 - [x] [Jewels and Stones](./Python/Easy/782. Jewels and Stones/)
 - [ ] Find the Difference
 - [ ] Ransom Note
@@ -213,7 +213,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 PART  2: SUBSTRINGS, PATTERNS & INTENTIO
 - [ ] Substrings with Three Distinct Characters
-- [ ] Longest Substring Without Repeating Characters
+- [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 - [ ] Check Prefix of String
 - [ ] Minimize String Length
 - [ ] Encrypted String
