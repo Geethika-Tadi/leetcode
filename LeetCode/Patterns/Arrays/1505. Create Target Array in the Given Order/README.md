@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/create-target-array-in-the-given-order/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 43.4 MB
+- **Runtime:** 0 ms
+- **Memory:** 19 MB
 
 ---
 
