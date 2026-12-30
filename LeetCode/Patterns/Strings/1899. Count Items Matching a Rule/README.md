@@ -8,8 +8,8 @@
 Array, String
 
 ### 🚀 Performance
-- **Runtime:** 4 ms
-- **Memory:** 23.3 MB
+- **Runtime:** 1 ms
+- **Memory:** 23.5 MB
 
 ---
 
