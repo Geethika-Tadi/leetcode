@@ -6,6 +6,6 @@ class Solution:
                 sub=s[i:j]
                 if all(ch.lower() in sub and ch.upper() in sub for ch in sub):
                     if len(sub)>len(ans):
-                        ans=sub
+                         ans=sub      
         return ans
         
