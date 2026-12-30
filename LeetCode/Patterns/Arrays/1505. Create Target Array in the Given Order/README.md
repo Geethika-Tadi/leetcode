@@ -8,8 +8,8 @@
 Array, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 43.3 MB
+- **Runtime:** 1 ms
+- **Memory:** 43.4 MB
 
 ---
 
