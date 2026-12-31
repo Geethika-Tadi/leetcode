@@ -19,7 +19,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Rotate Image
 - [ ] Merge Intervals
 - [x] [Find the Duplicate Number](./Java/Medium/287. Find the Duplicate Number/)
-- [x] [Trapping Rain Water](./Python/Hard/42. Trapping Rain Water/)
+- [x] [Trapping Rain Water](./Java/Hard/42. Trapping Rain Water/)
 
 ### 📂 Two Pointers & Hashing
 - [x] [Search a 2D Matrix](./Python/Medium/74. Search a 2D Matrix/)
